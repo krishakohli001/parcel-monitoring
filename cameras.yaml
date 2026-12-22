@@ -1,0 +1,14 @@
+# Cameras. Paths are relative to the project root. Never put passwords here (they belong in .env).
+out_dir: data/out
+cameras:
+  - {id: nv26-0, source: data/raw/nvidia/Warehouse_026/Camera_0000.mp4}
+  - {id: nv26-1, source: data/raw/nvidia/Warehouse_026/Camera_0001.mp4}
+  - {id: nv26-2, source: data/raw/nvidia/Warehouse_026/Camera_0002.mp4}
+  - {id: nv26-3, source: data/raw/nvidia/Warehouse_026/Camera_0003.mp4}
+  - {id: nv27-0, source: data/raw/nvidia/Warehouse_027/Camera_0000.mp4}
+  - {id: nv27-1, source: data/raw/nvidia/Warehouse_027/Camera_0001.mp4}
+  - {id: nv27-2, source: data/raw/nvidia/Warehouse_027/Camera_0002.mp4}
+  - {id: nv27-3, source: data/raw/nvidia/Warehouse_027/Camera_0003.mp4}
+  - {id: nv27-4, source: data/raw/nvidia/Warehouse_027/Camera_0004.mp4}
+  - {id: nv27-5, source: data/raw/nvidia/Warehouse_027/Camera_0005.mp4}
+  - {id: nv27-6, source: data/raw/nvidia/Warehouse_027/Camera_0006.mp4}
